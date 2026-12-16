@@ -1,0 +1,176 @@
+{
+  "lingua": "Nharé (língua fictícia da demo)",
+  "aviso": "SIMULAÇÃO rotulada: língua, palavras e falantes são fictícios.",
+  "falantesFicticios": 84,
+  "fatores": {
+    "transmissão entre gerações": 0.35,
+    "domínios de uso": 0.45,
+    "documentação": 0.62,
+    "mídia e escola": 0.28,
+    "atitude da comunidade": 0.71
+  },
+  "entradas": [
+    {
+      "palavra": "nharé",
+      "glosa": "rio",
+      "classe": "substantivo",
+      "campo": "natureza",
+      "silabas": "nha-re",
+      "exemplo": "Nharé tuma.",
+      "exemploTraducao": "O rio corre."
+    },
+    {
+      "palavra": "tuma",
+      "glosa": "correr, fluir",
+      "classe": "verbo",
+      "campo": "movimento",
+      "silabas": "tu-ma",
+      "exemplo": "Nharé tuma.",
+      "exemploTraducao": "O rio corre."
+    },
+    {
+      "palavra": "katu",
+      "glosa": "bom, bonito",
+      "classe": "adjetivo",
+      "campo": "qualidade",
+      "silabas": "ka-tu",
+      "exemplo": "Katu ara.",
+      "exemploTraducao": "Dia bonito."
+    },
+    {
+      "palavra": "ara",
+      "glosa": "dia, luz do dia",
+      "classe": "substantivo",
+      "campo": "tempo",
+      "silabas": "a-ra",
+      "exemplo": "Katu ara.",
+      "exemploTraducao": "Dia bonito."
+    },
+    {
+      "palavra": "pytã",
+      "glosa": "vermelho",
+      "classe": "adjetivo",
+      "campo": "cor",
+      "silabas": "py-ta",
+      "exemplo": "Pytã yvoty.",
+      "exemploTraducao": "Flor vermelha."
+    },
+    {
+      "palavra": "yvoty",
+      "glosa": "flor",
+      "classe": "substantivo",
+      "campo": "natureza",
+      "silabas": "y-vo-ty",
+      "exemplo": "Pytã yvoty.",
+      "exemploTraducao": "Flor vermelha."
+    },
+    {
+      "palavra": "mitã",
+      "glosa": "criança",
+      "classe": "substantivo",
+      "campo": "família",
+      "silabas": "mi-ta",
+      "exemplo": "Mitã nhe'ẽ.",
+      "exemploTraducao": "A criança fala."
+    },
+    {
+      "palavra": "nhe'ẽ",
+      "glosa": "falar, palavra",
+      "classe": "verbo",
+      "campo": "comunicação",
+      "silabas": "nhe-e",
+      "exemplo": "Mitã nhe'ẽ.",
+      "exemploTraducao": "A criança fala."
+    },
+    {
+      "palavra": "tuva",
+      "glosa": "pai, ancião",
+      "classe": "substantivo",
+      "campo": "família",
+      "silabas": "tu-va",
+      "exemplo": "Tuva nhe'ẽ katu.",
+      "exemploTraducao": "O ancião fala bem."
+    },
+    {
+      "palavra": "oka",
+      "glosa": "casa, aldeia",
+      "classe": "substantivo",
+      "campo": "moradia",
+      "silabas": "o-ka",
+      "exemplo": "Oka guasu.",
+      "exemploTraducao": "Casa grande."
+    },
+    {
+      "palavra": "guasu",
+      "glosa": "grande",
+      "classe": "adjetivo",
+      "campo": "qualidade",
+      "silabas": "gua-su",
+      "exemplo": "Oka guasu.",
+      "exemploTraducao": "Casa grande."
+    },
+    {
+      "palavra": "mba'e",
+      "glosa": "coisa, objeto",
+      "classe": "substantivo",
+      "campo": "objetos",
+      "silabas": "mba-e",
+      "exemplo": "Mba'e katu.",
+      "exemploTraducao": "Coisa boa."
+    },
+    {
+      "palavra": "jasy",
+      "glosa": "lua",
+      "classe": "substantivo",
+      "campo": "tempo",
+      "silabas": "ja-sy",
+      "exemplo": "Jasy ara.",
+      "exemploTraducao": "Luz da lua."
+    },
+    {
+      "palavra": "yvy",
+      "glosa": "terra, chão",
+      "classe": "substantivo",
+      "campo": "natureza",
+      "silabas": "y-vy",
+      "exemplo": "Yvy katu.",
+      "exemploTraducao": "Terra boa."
+    },
+    {
+      "palavra": "ka'aguy",
+      "glosa": "mata, floresta",
+      "classe": "substantivo",
+      "campo": "natureza",
+      "silabas": "ka-a-guy",
+      "exemplo": "Ka'aguy guasu.",
+      "exemploTraducao": "Mata grande."
+    },
+    {
+      "palavra": "tembi'u",
+      "glosa": "comida",
+      "classe": "substantivo",
+      "campo": "alimentação",
+      "silabas": "tem-bi-u",
+      "exemplo": "Tembi'u katu.",
+      "exemploTraducao": "Comida boa."
+    },
+    {
+      "palavra": "karu",
+      "glosa": "comer",
+      "classe": "verbo",
+      "campo": "alimentação",
+      "silabas": "ka-ru",
+      "exemplo": "Mitã karu.",
+      "exemploTraducao": "A criança come."
+    },
+    {
+      "palavra": "ae",
+      "glosa": "sim, pois é (partícula de concordância)",
+      "classe": "partícula",
+      "campo": "comunicação",
+      "silabas": "a-e",
+      "exemplo": "Ae, katu.",
+      "exemploTraducao": "Sim, é bom."
+    }
+  ]
+}
