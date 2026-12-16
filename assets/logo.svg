@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="28" fill="#4a3826"/>
+<circle cx="72" cy="96" r="44" fill="#2e2113" stroke="#c9b48a" stroke-width="5"/>
+<circle cx="168" cy="96" r="44" fill="#2e2113" stroke="#c9b48a" stroke-width="5"/>
+<g fill="#f3ead8">
+<circle cx="72" cy="66" r="9"/><circle cx="98" cy="111" r="9"/><circle cx="46" cy="111" r="9"/>
+<circle cx="168" cy="66" r="9"/><circle cx="194" cy="111" r="9"/><circle cx="142" cy="111" r="9"/>
+</g>
+<circle cx="72" cy="96" r="11" fill="#c9a227"/><circle cx="168" cy="96" r="11" fill="#c9a227"/>
+<rect x="98" y="84" width="44" height="24" fill="#1d140b" stroke="#c9b48a" stroke-width="2"/>
+<rect x="52" y="162" width="136" height="34" fill="#f7ecd2"/>
+<text x="120" y="186" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#33241a">nharé · rio</text>
+<text x="120" y="224" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#f3ead8">ARA 989</text>
+</svg>

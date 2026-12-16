@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430">
+<rect width="760" height="430" fill="#f3ead8"/>
+<text x="40" y="46" font-family="Georgia,serif" font-size="24" fill="#33241a">Vitalidade da língua fictícia (simulado)</text>
+<text x="40" y="70" font-family="Georgia,serif" font-size="13" fill="#7a6440">ARA 989 · Línguas em Extinção · Nharé fictícia · grau: em perigo (simulado)</text>
+<text x="40" y="122" font-size="14" fill="#33241a">transmissão entre gerações</text>
+<rect x="300" y="104" width="380" height="24" fill="#e2d3b2" stroke="#b39b6d"/>
+<rect x="300" y="104" width="133.0" height="24" fill="#8a4b2a"/>
+<text x="441.0" y="121" font-size="13" fill="#33241a">0,35</text>
+<text x="40" y="178" font-size="14" fill="#33241a">domínios de uso</text>
+<rect x="300" y="160" width="380" height="24" fill="#e2d3b2" stroke="#b39b6d"/>
+<rect x="300" y="160" width="171.0" height="24" fill="#b56545"/>
+<text x="479.0" y="177" font-size="13" fill="#33241a">0,45</text>
+<text x="40" y="234" font-size="14" fill="#33241a">documentação</text>
+<rect x="300" y="216" width="380" height="24" fill="#e2d3b2" stroke="#b39b6d"/>
+<rect x="300" y="216" width="235.6" height="24" fill="#5f8a7a"/>
+<text x="543.6" y="233" font-size="13" fill="#33241a">0,62</text>
+<text x="40" y="290" font-size="14" fill="#33241a">mídia e escola</text>
+<rect x="300" y="272" width="380" height="24" fill="#e2d3b2" stroke="#b39b6d"/>
+<rect x="300" y="272" width="106.4" height="24" fill="#c9a227"/>
+<text x="414.4" y="289" font-size="13" fill="#33241a">0,28</text>
+<text x="40" y="346" font-size="14" fill="#33241a">atitude da comunidade</text>
+<rect x="300" y="328" width="380" height="24" fill="#e2d3b2" stroke="#b39b6d"/>
+<rect x="300" y="328" width="269.8" height="24" fill="#5d4a7a"/>
+<text x="577.8" y="345" font-size="13" fill="#33241a">0,71</text>
+<text x="40" y="404" font-size="13" fill="#7a6440">pontuação ponderada 0,467 · fatores inventados para a demo</text>
+</svg>
